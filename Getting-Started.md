@@ -32,7 +32,7 @@ export MIPS_BINUTILS_PREFIX=mips-linux-gnu-
 Save and close/reopen your terminal window.
 
 ## Step 4: 
-Make a fork of the main repository https://github.com/zeldaret/oot_src.git and clone your fork.
+Make a fork of the main repository https://github.com/n64decomp/oot.git and clone your fork.
 
 ## Step 5: 
 
